@@ -8,7 +8,7 @@ This project demonstrates full-stack development using React, Node.js, Express, 
 <img width="863" height="752" alt="Screenshot 2026-03-16 182526" src="https://github.com/user-attachments/assets/44c4eb9b-1e11-4006-9755-303821083569" />
 
 
-Features
+Features:
 
 Add new expenses with title, category, amount, and date
 
@@ -31,24 +31,9 @@ Dashboard Overview
 
 Shows total spending, monthly spending, and recent transactions.
 
-Add Expense Form
 
-Users can quickly add expenses with category and date selection.
-
-Category Filtering
-
-Expenses can be filtered by categories like Food, Transport, and Shopping.
-
-Expense List
-
-Displays transactions with edit and delete functionality.
-
-Financial Summary
-
-Automatic calculations for total spending and monthly spending.
-
-Tech Stack
-Frontend
+Tech Stack:
+Frontend:
 
 React
 
@@ -58,7 +43,7 @@ Tailwind CSS
 
 Axios
 
-Backend
+Backend:
 
 Node.js
 
@@ -113,34 +98,33 @@ Update Expense
 PUT /api/expenses/:id
 Delete Expense
 DELETE /api/expenses/:id
-What I Learned
 
-Building a full-stack application using the MERN stack
 
-Designing RESTful APIs
+What I Learned:
 
-Managing application state with React hooks
+-Building a full-stack application using the MERN stack
 
-Optimizing performance using useMemo and useCallback
+-Designing RESTful APIs
 
-Creating reusable UI components
+-Managing application state with React hooks
 
-Deploying full-stack apps to cloud platforms
+-Optimizing performance using useMemo and useCallback
 
-Future Improvements
+-Creating reusable UI components
 
-Expense analytics charts
+-Deploying full-stack apps to cloud platforms
 
-Search functionality
+Future Improvements:
 
-User authentication
+-Expense analytics charts
 
-Budget tracking
+-Search functionality
 
-Dark mode support
+-User authentication
 
-Author
+-Budget tracking
 
-Your Name
+-Dark mode support
 
+Author:
 Nathaniel Kiwa 
